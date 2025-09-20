@@ -1,4 +1,3 @@
-cat > /opt/runic-bot/bot.py <<'EOF'
 import asyncio
 import logging
 import os
@@ -23,7 +22,7 @@ COOLDOWN_DAYS = int(os.getenv("COOLDOWN_DAYS", "21"))
 ADMIN_ID = int(os.getenv("ADMIN_ID", "0"))
 
 if not BOT_TOKEN or not CHANNEL_USERNAME:
-    raise RuntimeError("Заполни BOT_TOKEN и CHANNEL_USERNAME (без @) в .env")
+    raise RuntimeError("Р—Р°РїРѕР»РЅРё BOT_TOKEN Рё CHANNEL_USERNAME (Р±РµР· @) РІ .env")
 
 def channel_ref_for_api() -> str:
     return f"@{CHANNEL_USERNAME}"
@@ -102,30 +101,30 @@ class Register(StatesGroup):
 # ---------------------- RUNES DATA (1..24) ----------------------
 RUNES = [
     None,
-    {"glyph": "?", "en": "Fehu",    "ru": "Феху",     "kw": ["ресурс", "деньги", "прибыль", "материальный поток"]},   # 1
-    {"glyph": "?", "en": "Uruz",    "ru": "Уруз",     "kw": ["сила", "здоровье", "выносливость", "прорыв"]},           # 2
-    {"glyph": "?", "en": "Thurisaz","ru": "Турисаз",  "kw": ["разрушение преград", "защита", "воля", "катализ"]},     # 3
-    {"glyph": "?", "en": "Ansuz",   "ru": "Ансуз",    "kw": ["слово", "знаки", "коммуникация", "инсайт"]},              # 4
-    {"glyph": "?", "en": "Raidho",  "ru": "Райдо",    "kw": ["движение", "дорога", "логистика", "поток клиентов"]},   # 5
-    {"glyph": "?", "en": "Kenaz",   "ru": "Кеназ",    "kw": ["ясность", "талант", "огонь", "раскрытие потенциала"]},   # 6
-    {"glyph": "?", "en": "Gebo",    "ru": "Гебо",     "kw": ["обмен", "подарок", "партнёрство", "взаимность"]},       # 7
-    {"glyph": "?", "en": "Wunjo",   "ru": "Вуньо",    "kw": ["радость", "успех", "гармония", "удовлетворение"]},      # 8
-    {"glyph": "?", "en": "Hagalaz", "ru": "Хагалаз",  "kw": ["перелом", "шторм", "очистка", "перезагрузка"]},         # 9
-    {"glyph": "?", "en": "Nauthiz", "ru": "Наутиз",   "kw": ["необходимость", "дисциплина", "собранность", "пауза"]}, # 10
-    {"glyph": "?", "en": "Isa",     "ru": "Иса",      "kw": ["стабилизация", "заморозка", "фокус", "сохранение"]},    # 11
-    {"glyph": "?", "en": "Jera",    "ru": "Йера",     "kw": ["урожай", "результат", "цикл", "сроки"]},                 # 12
-    {"glyph": "?", "en": "Eihwaz",  "ru": "Эйваз",    "kw": ["ядро", "стойкость", "перепутье", "трансформация"]},     # 13
-    {"glyph": "?", "en": "Perthro", "ru": "Перт",     "kw": ["шанс", "тайна", "поворот", "интуиция"]},                 # 14
-    {"glyph": "?", "en": "Algiz",   "ru": "Альгиз",   "kw": ["защита", "наставничество", "поток свыше", "безопасность"]},# 15
-    {"glyph": "?", "en": "Sowilo",  "ru": "Соуло",    "kw": ["успех", "солнце", "победа", "энергия"]},                 # 16
-    {"glyph": "?", "en": "Tiwaz",   "ru": "Тейваз",   "kw": ["честь", "цель", "воля", "справедливость"]},              # 17
-    {"glyph": "?", "en": "Berkano", "ru": "Беркана",  "kw": ["рост", "забота", "новое", "укоренение"]},                # 18
-    {"glyph": "?", "en": "Ehwaz",   "ru": "Эваз",     "kw": ["движение вперёд", "команда", "проводник", "синхрон"]},  # 19
-    {"glyph": "?", "en": "Mannaz",  "ru": "Манназ",   "kw": ["я-личность", "люди", "сообщество", "разум"]},           # 20
-    {"glyph": "?", "en": "Laguz",   "ru": "Лагуз",    "kw": ["поток", "интуиция", "эмоции", "творчество"]},           # 21
-    {"glyph": "?", "en": "Ingwaz",  "ru": "Ингуз",    "kw": ["семя", "созревание", "резерв", "завершение цикла"]},    # 22
-    {"glyph": "?", "en": "Dagaz",   "ru": "Дагаз",    "kw": ["прорыв", "рассвет", "переход", "инсайт"]},              # 23
-    {"glyph": "?", "en": "Othala",  "ru": "Отал",     "kw": ["наследие", "дом", "капитал", "границы"]},                # 24
+    {"glyph": "бљ ", "en": "Fehu",    "ru": "Р¤РµС…Сѓ",     "kw": ["СЂРµСЃСѓСЂСЃ", "РґРµРЅСЊРіРё", "РїСЂРёР±С‹Р»СЊ", "РјР°С‚РµСЂРёР°Р»СЊРЅС‹Р№ РїРѕС‚РѕРє"]},   # 1
+    {"glyph": "бљў", "en": "Uruz",    "ru": "РЈСЂСѓР·",     "kw": ["СЃРёР»Р°", "Р·РґРѕСЂРѕРІСЊРµ", "РІС‹РЅРѕСЃР»РёРІРѕСЃС‚СЊ", "РїСЂРѕСЂС‹РІ"]},           # 2
+    {"glyph": "бљ¦", "en": "Thurisaz","ru": "РўСѓСЂРёСЃР°Р·",  "kw": ["СЂР°Р·СЂСѓС€РµРЅРёРµ РїСЂРµРіСЂР°Рґ", "Р·Р°С‰РёС‚Р°", "РІРѕР»СЏ", "РєР°С‚Р°Р»РёР·"]},     # 3
+    {"glyph": "бљЁ", "en": "Ansuz",   "ru": "РђРЅСЃСѓР·",    "kw": ["СЃР»РѕРІРѕ", "Р·РЅР°РєРё", "РєРѕРјРјСѓРЅРёРєР°С†РёСЏ", "РёРЅСЃР°Р№С‚"]},              # 4
+    {"glyph": "бљ±", "en": "Raidho",  "ru": "Р Р°Р№РґРѕ",    "kw": ["РґРІРёР¶РµРЅРёРµ", "РґРѕСЂРѕРіР°", "Р»РѕРіРёСЃС‚РёРєР°", "РїРѕС‚РѕРє РєР»РёРµРЅС‚РѕРІ"]},   # 5
+    {"glyph": "бљІ", "en": "Kenaz",   "ru": "РљРµРЅР°Р·",    "kw": ["СЏСЃРЅРѕСЃС‚СЊ", "С‚Р°Р»Р°РЅС‚", "РѕРіРѕРЅСЊ", "СЂР°СЃРєСЂС‹С‚РёРµ РїРѕС‚РµРЅС†РёР°Р»Р°"]},   # 6
+    {"glyph": "бљ·", "en": "Gebo",    "ru": "Р“РµР±Рѕ",     "kw": ["РѕР±РјРµРЅ", "РїРѕРґР°СЂРѕРє", "РїР°СЂС‚РЅС‘СЂСЃС‚РІРѕ", "РІР·Р°РёРјРЅРѕСЃС‚СЊ"]},       # 7
+    {"glyph": "бљ№", "en": "Wunjo",   "ru": "Р’СѓРЅСЊРѕ",    "kw": ["СЂР°РґРѕСЃС‚СЊ", "СѓСЃРїРµС…", "РіР°СЂРјРѕРЅРёСЏ", "СѓРґРѕРІР»РµС‚РІРѕСЂРµРЅРёРµ"]},      # 8
+    {"glyph": "бљє", "en": "Hagalaz", "ru": "РҐР°РіР°Р»Р°Р·",  "kw": ["РїРµСЂРµР»РѕРј", "С€С‚РѕСЂРј", "РѕС‡РёСЃС‚РєР°", "РїРµСЂРµР·Р°РіСЂСѓР·РєР°"]},         # 9
+    {"glyph": "бљѕ", "en": "Nauthiz", "ru": "РќР°СѓС‚РёР·",   "kw": ["РЅРµРѕР±С…РѕРґРёРјРѕСЃС‚СЊ", "РґРёСЃС†РёРїР»РёРЅР°", "СЃРѕР±СЂР°РЅРЅРѕСЃС‚СЊ", "РїР°СѓР·Р°"]}, # 10
+    {"glyph": "б›Ѓ", "en": "Isa",     "ru": "РСЃР°",      "kw": ["СЃС‚Р°Р±РёР»РёР·Р°С†РёСЏ", "Р·Р°РјРѕСЂРѕР·РєР°", "С„РѕРєСѓСЃ", "СЃРѕС…СЂР°РЅРµРЅРёРµ"]},    # 11
+    {"glyph": "б›ѓ", "en": "Jera",    "ru": "Р™РµСЂР°",     "kw": ["СѓСЂРѕР¶Р°Р№", "СЂРµР·СѓР»СЊС‚Р°С‚", "С†РёРєР»", "СЃСЂРѕРєРё"]},                 # 12
+    {"glyph": "б›‡", "en": "Eihwaz",  "ru": "Р­Р№РІР°Р·",    "kw": ["СЏРґСЂРѕ", "СЃС‚РѕР№РєРѕСЃС‚СЊ", "РїРµСЂРµРїСѓС‚СЊРµ", "С‚СЂР°РЅСЃС„РѕСЂРјР°С†РёСЏ"]},     # 13
+    {"glyph": "б›€", "en": "Perthro", "ru": "РџРµСЂС‚",     "kw": ["С€Р°РЅСЃ", "С‚Р°Р№РЅР°", "РїРѕРІРѕСЂРѕС‚", "РёРЅС‚СѓРёС†РёСЏ"]},                 # 14
+    {"glyph": "б›‰", "en": "Algiz",   "ru": "РђР»СЊРіРёР·",   "kw": ["Р·Р°С‰РёС‚Р°", "РЅР°СЃС‚Р°РІРЅРёС‡РµСЃС‚РІРѕ", "РїРѕС‚РѕРє СЃРІС‹С€Рµ", "Р±РµР·РѕРїР°СЃРЅРѕСЃС‚СЊ"]},# 15
+    {"glyph": "б›‹", "en": "Sowilo",  "ru": "РЎРѕСѓР»Рѕ",    "kw": ["СѓСЃРїРµС…", "СЃРѕР»РЅС†Рµ", "РїРѕР±РµРґР°", "СЌРЅРµСЂРіРёСЏ"]},                 # 16
+    {"glyph": "б›Џ", "en": "Tiwaz",   "ru": "РўРµР№РІР°Р·",   "kw": ["С‡РµСЃС‚СЊ", "С†РµР»СЊ", "РІРѕР»СЏ", "СЃРїСЂР°РІРµРґР»РёРІРѕСЃС‚СЊ"]},              # 17
+    {"glyph": "б›’", "en": "Berkano", "ru": "Р‘РµСЂРєР°РЅР°",  "kw": ["СЂРѕСЃС‚", "Р·Р°Р±РѕС‚Р°", "РЅРѕРІРѕРµ", "СѓРєРѕСЂРµРЅРµРЅРёРµ"]},                # 18
+    {"glyph": "б›–", "en": "Ehwaz",   "ru": "Р­РІР°Р·",     "kw": ["РґРІРёР¶РµРЅРёРµ РІРїРµСЂС‘Рґ", "РєРѕРјР°РЅРґР°", "РїСЂРѕРІРѕРґРЅРёРє", "СЃРёРЅС…СЂРѕРЅ"]},  # 19
+    {"glyph": "б›—", "en": "Mannaz",  "ru": "РњР°РЅРЅР°Р·",   "kw": ["СЏ-Р»РёС‡РЅРѕСЃС‚СЊ", "Р»СЋРґРё", "СЃРѕРѕР±С‰РµСЃС‚РІРѕ", "СЂР°Р·СѓРј"]},           # 20
+    {"glyph": "б›љ", "en": "Laguz",   "ru": "Р›Р°РіСѓР·",    "kw": ["РїРѕС‚РѕРє", "РёРЅС‚СѓРёС†РёСЏ", "СЌРјРѕС†РёРё", "С‚РІРѕСЂС‡РµСЃС‚РІРѕ"]},           # 21
+    {"glyph": "б›ќ", "en": "Ingwaz",  "ru": "РРЅРіСѓР·",    "kw": ["СЃРµРјСЏ", "СЃРѕР·СЂРµРІР°РЅРёРµ", "СЂРµР·РµСЂРІ", "Р·Р°РІРµСЂС€РµРЅРёРµ С†РёРєР»Р°"]},    # 22
+    {"glyph": "б›ћ", "en": "Dagaz",   "ru": "Р”Р°РіР°Р·",    "kw": ["РїСЂРѕСЂС‹РІ", "СЂР°СЃСЃРІРµС‚", "РїРµСЂРµС…РѕРґ", "РёРЅСЃР°Р№С‚"]},              # 23
+    {"glyph": "б›џ", "en": "Othala",  "ru": "РћС‚Р°Р»",     "kw": ["РЅР°СЃР»РµРґРёРµ", "РґРѕРј", "РєР°РїРёС‚Р°Р»", "РіСЂР°РЅРёС†С‹"]},                # 24
 ]
 
 # ---------------------- UTILS ----------------------
@@ -148,7 +147,7 @@ def reduce_to_1_24(n: int) -> int:
     return n
 
 def map_component_to_index(n: int) -> int:
-    # Для дня и месяца: если <=24 — берём как есть, иначе — сумма цифр (25>7, 31>4)
+    # Р”Р»СЏ РґРЅСЏ Рё РјРµСЃСЏС†Р°: РµСЃР»Рё <=24 вЂ” Р±РµСЂС‘Рј РєР°Рє РµСЃС‚СЊ, РёРЅР°С‡Рµ вЂ” СЃСѓРјРјР° С†РёС„СЂ (25в†’7, 31в†’4)
     return n if n <= 24 else digit_sum(n)
 
 def parse_dob_any(text: str) -> Optional[date]:
@@ -169,19 +168,19 @@ def build_ogovor4(r1: dict, r2: dict, r3: dict, r4: dict) -> str:
     kws = [r1["kw"][0], r2["kw"][0], r3["kw"][0], r4["kw"][0]]
     kws_text = ", ".join(kws)
     return (
-        f"Силой рунической формулы {r1['ru']}–{r2['ru']}–{r3['ru']}–{r4['ru']} "
-        f"({r1['glyph']} {r2['glyph']} {r3['glyph']} {r4['glyph']}) активирую и усиливаю: {kws_text}. "
-        "Формула действует мягко, безопасно и своевременно, без вреда для меня и других, "
-        "во благо и в соответствии с наилучшим исходом. Да будет так."
+        f"РЎРёР»РѕР№ СЂСѓРЅРёС‡РµСЃРєРѕР№ С„РѕСЂРјСѓР»С‹ {r1['ru']}вЂ“{r2['ru']}вЂ“{r3['ru']}вЂ“{r4['ru']} "
+        f"({r1['glyph']} {r2['glyph']} {r3['glyph']} {r4['glyph']}) Р°РєС‚РёРІРёСЂСѓСЋ Рё СѓСЃРёР»РёРІР°СЋ: {kws_text}. "
+        "Р¤РѕСЂРјСѓР»Р° РґРµР№СЃС‚РІСѓРµС‚ РјСЏРіРєРѕ, Р±РµР·РѕРїР°СЃРЅРѕ Рё СЃРІРѕРµРІСЂРµРјРµРЅРЅРѕ, Р±РµР· РІСЂРµРґР° РґР»СЏ РјРµРЅСЏ Рё РґСЂСѓРіРёС…, "
+        "РІРѕ Р±Р»Р°РіРѕ Рё РІ СЃРѕРѕС‚РІРµС‚СЃС‚РІРёРё СЃ РЅР°РёР»СѓС‡С€РёРј РёСЃС…РѕРґРѕРј. Р”Р° Р±СѓРґРµС‚ С‚Р°Рє."
     )
 
 def compose_formula4_for_user(today_day: int, dob_iso_or_raw: str) -> str:
     """
-    4 руны:
-      1) по сегодняшнему дню месяца,
-      2) по ДНЮ рождения,
-      3) по МЕСЯЦУ рождения,
-      4) по ГОДУ рождения (сведённому к 1..24).
+    4 СЂСѓРЅС‹:
+      1) РїРѕ СЃРµРіРѕРґРЅСЏС€РЅРµРјСѓ РґРЅСЋ РјРµСЃСЏС†Р°,
+      2) РїРѕ Р”РќР® СЂРѕР¶РґРµРЅРёСЏ,
+      3) РїРѕ РњР•РЎРЇР¦РЈ СЂРѕР¶РґРµРЅРёСЏ,
+      4) РїРѕ Р“РћР”РЈ СЂРѕР¶РґРµРЅРёСЏ (СЃРІРµРґС‘РЅРЅРѕРјСѓ Рє 1..24).
     """
     i1 = map_component_to_index(today_day)
 
@@ -199,16 +198,16 @@ def compose_formula4_for_user(today_day: int, dob_iso_or_raw: str) -> str:
 
     r1, r2, r3, r4 = RUNES[i1], RUNES[i2], RUNES[i3], RUNES[i4]
 
-    title = f"{r1['glyph']} {r2['glyph']} {r3['glyph']} {r4['glyph']} — {r1['ru']}–{r2['ru']}–{r3['ru']}–{r4['ru']}"
+    title = f"{r1['glyph']} {r2['glyph']} {r3['glyph']} {r4['glyph']} вЂ” {r1['ru']}вЂ“{r2['ru']}вЂ“{r3['ru']}вЂ“{r4['ru']}"
     logic = (
-        f"Логика: {r1['ru']} задаёт тон текущего дня; "
-        f"{r2['ru']} — твой врождённый ритм (день рождения); "
-        f"{r3['ru']} — сезонный код (месяц рождения); "
-        f"{r4['ru']} — поколенческий вектор (год рождения)."
+        f"Р›РѕРіРёРєР°: {r1['ru']} Р·Р°РґР°С‘С‚ С‚РѕРЅ С‚РµРєСѓС‰РµРіРѕ РґРЅСЏ; "
+        f"{r2['ru']} вЂ” С‚РІРѕР№ РІСЂРѕР¶РґС‘РЅРЅС‹Р№ СЂРёС‚Рј (РґРµРЅСЊ СЂРѕР¶РґРµРЅРёСЏ); "
+        f"{r3['ru']} вЂ” СЃРµР·РѕРЅРЅС‹Р№ РєРѕРґ (РјРµСЃСЏС† СЂРѕР¶РґРµРЅРёСЏ); "
+        f"{r4['ru']} вЂ” РїРѕРєРѕР»РµРЅС‡РµСЃРєРёР№ РІРµРєС‚РѕСЂ (РіРѕРґ СЂРѕР¶РґРµРЅРёСЏ)."
     )
     ogovor = build_ogovor4(r1, r2, r3, r4)
 
-    return f"{title}\n{logic}\n\nОговор:\n{ogovor}"
+    return f"{title}\n{logic}\n\nРћРіРѕРІРѕСЂ:\n{ogovor}"
 
 def fmt_cooldown_msg(last_dt: datetime, cooldown_days: int) -> str:
     next_time = last_dt + timedelta(days=cooldown_days)
@@ -216,24 +215,24 @@ def fmt_cooldown_msg(last_dt: datetime, cooldown_days: int) -> str:
     days = remaining.days
     hours = remaining.seconds // 3600
     parts = []
-    if days > 0: parts.append(f"{days} дн.")
-    if hours > 0: parts.append(f"{hours} ч.")
-    left = " ".join(parts) if parts else "совсем чуть-чуть"
-    return f"До следующей формулы осталось: {left}. Приходи позже ?"
+    if days > 0: parts.append(f"{days} РґРЅ.")
+    if hours > 0: parts.append(f"{hours} С‡.")
+    left = " ".join(parts) if parts else "СЃРѕРІСЃРµРј С‡СѓС‚СЊ-С‡СѓС‚СЊ"
+    return f"Р”Рѕ СЃР»РµРґСѓСЋС‰РµР№ С„РѕСЂРјСѓР»С‹ РѕСЃС‚Р°Р»РѕСЃСЊ: {left}. РџСЂРёС…РѕРґРё РїРѕР·Р¶Рµ вњЁ"
 
 def sub_button_kb() -> ReplyKeyboardMarkup:
     return ReplyKeyboardMarkup(
         keyboard=[
-            [KeyboardButton(text="? Я подписался/подписалась")],
-            [KeyboardButton(text="?? Перейти в канал")]
+            [KeyboardButton(text="вњ… РЇ РїРѕРґРїРёСЃР°Р»СЃСЏ/РїРѕРґРїРёСЃР°Р»Р°СЃСЊ")],
+            [KeyboardButton(text="рџ”— РџРµСЂРµР№С‚Рё РІ РєР°РЅР°Р»")]
         ],
         resize_keyboard=True
     )
 
 MAIN_KB = ReplyKeyboardMarkup(
     keyboard=[
-        [KeyboardButton(text="?? Получить формулу")],
-        [KeyboardButton(text="?? Помощь")]
+        [KeyboardButton(text="рџ“њ РџРѕР»СѓС‡РёС‚СЊ С„РѕСЂРјСѓР»Сѓ")],
+        [KeyboardButton(text="в„№пёЏ РџРѕРјРѕС‰СЊ")]
     ],
     resize_keyboard=True
 )
@@ -247,36 +246,36 @@ async def cmd_start(message: Message, state: FSMContext):
     if not user:
         await state.set_state(Register.waiting_name)
         await message.answer(
-            "Привет! Дам формулу из 4 рун, но сначала познакомимся.\nКак тебя зовут?",
+            "РџСЂРёРІРµС‚! Р”Р°Рј С„РѕСЂРјСѓР»Сѓ РёР· 4 СЂСѓРЅ, РЅРѕ СЃРЅР°С‡Р°Р»Р° РїРѕР·РЅР°РєРѕРјРёРјСЃСЏ.\nРљР°Рє С‚РµР±СЏ Р·РѕРІСѓС‚?",
             reply_markup=ReplyKeyboardRemove()
         )
         return
 
     if not await is_subscribed(message.from_user.id):
         await message.answer(
-            f"{hbold('Шаг 1: Подписка')}\nЧтобы получить формулу, подпишись на канал.\nПосле подписки нажми «? Я подписался/подписалась».",
+            f"{hbold('РЁР°Рі 1: РџРѕРґРїРёСЃРєР°')}\nР§С‚РѕР±С‹ РїРѕР»СѓС‡РёС‚СЊ С„РѕСЂРјСѓР»Сѓ, РїРѕРґРїРёС€РёСЃСЊ РЅР° РєР°РЅР°Р».\nРџРѕСЃР»Рµ РїРѕРґРїРёСЃРєРё РЅР°Р¶РјРё В«вњ… РЇ РїРѕРґРїРёСЃР°Р»СЃСЏ/РїРѕРґРїРёСЃР°Р»Р°СЃСЊВ».",
             reply_markup=sub_button_kb()
         )
-        await message.answer(f"?? Ссылка на канал: {channel_link_for_user()}")
+        await message.answer(f"рџ”— РЎСЃС‹Р»РєР° РЅР° РєР°РЅР°Р»: {channel_link_for_user()}")
         return
 
-    await message.answer("Готово! Нажми «?? Получить формулу» или команду /formula", reply_markup=MAIN_KB)
+    await message.answer("Р“РѕС‚РѕРІРѕ! РќР°Р¶РјРё В«рџ“њ РџРѕР»СѓС‡РёС‚СЊ С„РѕСЂРјСѓР»СѓВ» РёР»Рё РєРѕРјР°РЅРґСѓ /formula", reply_markup=MAIN_KB)
 
 @router.message(Register.waiting_name)
 async def get_name(message: Message, state: FSMContext):
     name = message.text.strip()
     if len(name) < 2:
-        await message.answer("Имя слишком короткое. Введи, пожалуйста, нормальное имя ??")
+        await message.answer("РРјСЏ СЃР»РёС€РєРѕРј РєРѕСЂРѕС‚РєРѕРµ. Р’РІРµРґРё, РїРѕР¶Р°Р»СѓР№СЃС‚Р°, РЅРѕСЂРјР°Р»СЊРЅРѕРµ РёРјСЏ рџ™‚")
         return
     await state.update_data(name=name)
     await state.set_state(Register.waiting_dob)
-    await message.answer("Отлично. Теперь напиши дату рождения в формате ДД.ММ.ГГГГ (например, 25.12.1993)")
+    await message.answer("РћС‚Р»РёС‡РЅРѕ. РўРµРїРµСЂСЊ РЅР°РїРёС€Рё РґР°С‚Сѓ СЂРѕР¶РґРµРЅРёСЏ РІ С„РѕСЂРјР°С‚Рµ Р”Р”.РњРњ.Р“Р“Р“Р“ (РЅР°РїСЂРёРјРµСЂ, 25.12.1993)")
 
 @router.message(Register.waiting_dob)
 async def get_dob(message: Message, state: FSMContext):
     dob_obj = parse_dob_any(message.text.strip())
     if not dob_obj:
-        await message.answer("Не распознала дату. Укажи, пожалуйста, в формате ДД.ММ.ГГГГ")
+        await message.answer("РќРµ СЂР°СЃРїРѕР·РЅР°Р»Р° РґР°С‚Сѓ. РЈРєР°Р¶Рё, РїРѕР¶Р°Р»СѓР№СЃС‚Р°, РІ С„РѕСЂРјР°С‚Рµ Р”Р”.РњРњ.Р“Р“Р“Р“")
         return
 
     data = await state.get_data()
@@ -285,88 +284,88 @@ async def get_dob(message: Message, state: FSMContext):
 
     if not await is_subscribed(message.from_user.id):
         await message.answer(
-            f"{hbold('Шаг 1: Подписка')}\nЧтобы получить формулу, подпишись на канал.\nПосле подписки нажми «? Я подписался/подписалась».",
+            f"{hbold('РЁР°Рі 1: РџРѕРґРїРёСЃРєР°')}\nР§С‚РѕР±С‹ РїРѕР»СѓС‡РёС‚СЊ С„РѕСЂРјСѓР»Сѓ, РїРѕРґРїРёС€РёСЃСЊ РЅР° РєР°РЅР°Р».\nРџРѕСЃР»Рµ РїРѕРґРїРёСЃРєРё РЅР°Р¶РјРё В«вњ… РЇ РїРѕРґРїРёСЃР°Р»СЃСЏ/РїРѕРґРїРёСЃР°Р»Р°СЃСЊВ».",
             reply_markup=sub_button_kb()
         )
-        await message.answer(f"?? Ссылка на канал: {channel_link_for_user()}")
+        await message.answer(f"рџ”— РЎСЃС‹Р»РєР° РЅР° РєР°РЅР°Р»: {channel_link_for_user()}")
         return
 
-    await message.answer(f"{hitalic('Данные сохранены!')} Теперь можно запросить формулу.", reply_markup=MAIN_KB)
+    await message.answer(f"{hitalic('Р”Р°РЅРЅС‹Рµ СЃРѕС…СЂР°РЅРµРЅС‹!')} РўРµРїРµСЂСЊ РјРѕР¶РЅРѕ Р·Р°РїСЂРѕСЃРёС‚СЊ С„РѕСЂРјСѓР»Сѓ.", reply_markup=MAIN_KB)
 
-@router.message(F.text == "?? Перейти в канал")
+@router.message(F.text == "рџ”— РџРµСЂРµР№С‚Рё РІ РєР°РЅР°Р»")
 async def go_channel(message: Message):
-    await message.answer(f"?? Вот ссылка на канал: {channel_link_for_user()}")
+    await message.answer(f"рџ”— Р’РѕС‚ СЃСЃС‹Р»РєР° РЅР° РєР°РЅР°Р»: {channel_link_for_user()}")
 
-@router.message(F.text == "? Я подписался/подписалась")
+@router.message(F.text == "вњ… РЇ РїРѕРґРїРёСЃР°Р»СЃСЏ/РїРѕРґРїРёСЃР°Р»Р°СЃСЊ")
 async def confirm_sub(message: Message):
     if await is_subscribed(message.from_user.id):
-        await message.answer("Спасибо! Подписка подтверждена. Жми «?? Получить формулу».", reply_markup=MAIN_KB)
+        await message.answer("РЎРїР°СЃРёР±Рѕ! РџРѕРґРїРёСЃРєР° РїРѕРґС‚РІРµСЂР¶РґРµРЅР°. Р–РјРё В«рџ“њ РџРѕР»СѓС‡РёС‚СЊ С„РѕСЂРјСѓР»СѓВ».", reply_markup=MAIN_KB)
     else:
-        await message.answer("Похоже, подписки нет. Проверь ещё раз и нажми кнопку повторно.")
+        await message.answer("РџРѕС…РѕР¶Рµ, РїРѕРґРїРёСЃРєРё РЅРµС‚. РџСЂРѕРІРµСЂСЊ РµС‰С‘ СЂР°Р· Рё РЅР°Р¶РјРё РєРЅРѕРїРєСѓ РїРѕРІС‚РѕСЂРЅРѕ.")
 
 @router.message(Command("formula"))
-@router.message(F.text == "?? Получить формулу")
+@router.message(F.text == "рџ“њ РџРѕР»СѓС‡РёС‚СЊ С„РѕСЂРјСѓР»Сѓ")
 async def get_formula(message: Message):
-    # 1) подписка
+    # 1) РїРѕРґРїРёСЃРєР°
     if not await is_subscribed(message.from_user.id):
         await message.answer(
-            "Чтобы получить формулу, сначала подпишись на канал.\nПосле подписки вернись и нажми «? Я подписался/подписалась».",
+            "Р§С‚РѕР±С‹ РїРѕР»СѓС‡РёС‚СЊ С„РѕСЂРјСѓР»Сѓ, СЃРЅР°С‡Р°Р»Р° РїРѕРґРїРёС€РёСЃСЊ РЅР° РєР°РЅР°Р».\nРџРѕСЃР»Рµ РїРѕРґРїРёСЃРєРё РІРµСЂРЅРёСЃСЊ Рё РЅР°Р¶РјРё В«вњ… РЇ РїРѕРґРїРёСЃР°Р»СЃСЏ/РїРѕРґРїРёСЃР°Р»Р°СЃСЊВ».",
             reply_markup=sub_button_kb()
         )
-        await message.answer(f"?? Ссылка на канал: {channel_link_for_user()}")
+        await message.answer(f"рџ”— РЎСЃС‹Р»РєР° РЅР° РєР°РЅР°Р»: {channel_link_for_user()}")
         return
 
-    # 2) регистрация (нужна дата рождения)
+    # 2) СЂРµРіРёСЃС‚СЂР°С†РёСЏ (РЅСѓР¶РЅР° РґР°С‚Р° СЂРѕР¶РґРµРЅРёСЏ)
     user = get_user(message.from_user.id)
     if not user or not user.get("dob"):
-        await message.answer("Нужна дата рождения, чтобы собрать формулу из 4 рун. Напиши своё имя:")
+        await message.answer("РќСѓР¶РЅР° РґР°С‚Р° СЂРѕР¶РґРµРЅРёСЏ, С‡С‚РѕР±С‹ СЃРѕР±СЂР°С‚СЊ С„РѕСЂРјСѓР»Сѓ РёР· 4 СЂСѓРЅ. РќР°РїРёС€Рё СЃРІРѕС‘ РёРјСЏ:")
         state = dp.fsm.get_context(bot=bot, user_id=message.from_user.id, chat_id=message.chat.id)
         await state.set_state(Register.waiting_name)
         return
 
-    # 3) кулдаун
+    # 3) РєСѓР»РґР°СѓРЅ
     last_dt = get_last_issue_dt(message.from_user.id)
     if last_dt and datetime.utcnow() < last_dt + timedelta(days=COOLDOWN_DAYS):
         await message.answer(fmt_cooldown_msg(last_dt, COOLDOWN_DAYS))
         return
 
-    # 4) выдача формулы
+    # 4) РІС‹РґР°С‡Р° С„РѕСЂРјСѓР»С‹
     today_day = message.date.day
     formula_text = compose_formula4_for_user(today_day, user["dob"])
 
     await message.answer(
-        f"{hbold('Твоя формула из 4 рун:')}\n\n{formula_text}\n\n"
-        f"Следующую можно получить через {COOLDOWN_DAYS} дней.",
+        f"{hbold('РўРІРѕСЏ С„РѕСЂРјСѓР»Р° РёР· 4 СЂСѓРЅ:')}\n\n{formula_text}\n\n"
+        f"РЎР»РµРґСѓСЋС‰СѓСЋ РјРѕР¶РЅРѕ РїРѕР»СѓС‡РёС‚СЊ С‡РµСЂРµР· {COOLDOWN_DAYS} РґРЅРµР№.",
         reply_markup=MAIN_KB
     )
     set_last_issue_now(message.from_user.id)
 
     if ADMIN_ID:
         try:
-            await bot.send_message(ADMIN_ID, f"Выдана 4-рунная формула пользователю {message.from_user.id}")
+            await bot.send_message(ADMIN_ID, f"Р’С‹РґР°РЅР° 4-СЂСѓРЅРЅР°СЏ С„РѕСЂРјСѓР»Р° РїРѕР»СЊР·РѕРІР°С‚РµР»СЋ {message.from_user.id}")
         except Exception:
             pass
 
 @router.message(Command("help"))
-@router.message(F.text == "?? Помощь")
+@router.message(F.text == "в„№пёЏ РџРѕРјРѕС‰СЊ")
 async def cmd_help(message: Message):
     await message.answer(
-        "Бот выдаёт формулу из 4 рун:\n"
-        "1) по сегодняшнему дню месяца,\n"
-        "2) по дню рождения,\n"
-        "3) по месяцу рождения,\n"
-        "4) по году рождения (сведённому к 1..24).\n\n"
-        f"Новая выдача — не чаще 1 раза в {COOLDOWN_DAYS} дней.\n"
-        "Команды: /start, /formula, /help"
+        "Р‘РѕС‚ РІС‹РґР°С‘С‚ С„РѕСЂРјСѓР»Сѓ РёР· 4 СЂСѓРЅ:\n"
+        "1) РїРѕ СЃРµРіРѕРґРЅСЏС€РЅРµРјСѓ РґРЅСЋ РјРµСЃСЏС†Р°,\n"
+        "2) РїРѕ РґРЅСЋ СЂРѕР¶РґРµРЅРёСЏ,\n"
+        "3) РїРѕ РјРµСЃСЏС†Сѓ СЂРѕР¶РґРµРЅРёСЏ,\n"
+        "4) РїРѕ РіРѕРґСѓ СЂРѕР¶РґРµРЅРёСЏ (СЃРІРµРґС‘РЅРЅРѕРјСѓ Рє 1..24).\n\n"
+        f"РќРѕРІР°СЏ РІС‹РґР°С‡Р° вЂ” РЅРµ С‡Р°С‰Рµ 1 СЂР°Р·Р° РІ {COOLDOWN_DAYS} РґРЅРµР№.\n"
+        "РљРѕРјР°РЅРґС‹: /start, /formula, /help"
     )
 
 @router.message(Command("debug"))
 async def cmd_debug(message: Message):
     try:
         member = await bot.get_chat_member(chat_id=channel_ref_for_api(), user_id=message.from_user.id)
-        await message.answer(f"Статус в канале: <b>{member.status}</b>\nКанал: {channel_ref_for_api()}")
+        await message.answer(f"РЎС‚Р°С‚СѓСЃ РІ РєР°РЅР°Р»Рµ: <b>{member.status}</b>\nРљР°РЅР°Р»: {channel_ref_for_api()}")
     except Exception as e:
-        await message.answer(f"Ошибка get_chat_member: {hitalic(str(e))}\nКанал: {channel_ref_for_api()}")
+        await message.answer(f"РћС€РёР±РєР° get_chat_member: {hitalic(str(e))}\nРљР°РЅР°Р»: {channel_ref_for_api()}")
 
 # ---------------------- RUN ----------------------
 async def main():
@@ -375,5 +374,4 @@ async def main():
 
 if __name__ == "__main__":
     asyncio.run(main())
-EOF
-chmod 700 /opt/runic-bot
+
